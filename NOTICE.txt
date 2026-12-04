@@ -1,0 +1,9 @@
+JJ Coin - unofficial Minecraft 1.20.1 port
+Copyright (C) JdiJack (original JJ Coin mod for Minecraft 1.12-1.12.2).
+Licensed under the GNU General Public License, version 3 (META-INF/LICENSE).
+Original repository: https://github.com/JdiJack/JJ-Coin
+
+This is a modified version. It was made in December 2026 by KuroNeko87 (https://github.com/KuroNeko87/JJ-Coin-1.20.1) from the
+decompiled JJ Coin 1.0.5 release: the code was rewritten for Minecraft 1.20.1 / Forge 47, and the models,
+textures and translations are JdiJack's, unchanged except for moved folders and new translation keys.
+The port's code was written with AI assistance (Claude by Anthropic). See PORTING.md for the changes. It is not affiliated with or endorsed by JdiJack.

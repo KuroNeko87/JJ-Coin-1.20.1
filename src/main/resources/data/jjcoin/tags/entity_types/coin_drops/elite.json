@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:witch",
+    "minecraft:vindicator",
+    "minecraft:evoker",
+    "minecraft:enderman",
+    "minecraft:blaze",
+    "minecraft:wither_skeleton",
+    "minecraft:ghast",
+    "minecraft:piglin_brute",
+    "minecraft:ravager",
+    "minecraft:shulker"
+  ]
+}

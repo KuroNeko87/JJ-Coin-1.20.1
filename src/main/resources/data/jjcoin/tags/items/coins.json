@@ -1,0 +1,4 @@
+{
+  "replace": false,
+  "values": ["jjcoin:copper_coin", "jjcoin:silver_coin", "jjcoin:gold_coin", "jjcoin:diamond_coin"]
+}

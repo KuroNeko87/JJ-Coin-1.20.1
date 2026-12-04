@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "entries": [
+    "jjcoin:mob_coins/common",
+    "jjcoin:mob_coins/elite",
+    "jjcoin:mob_coins/boss"
+  ]
+}

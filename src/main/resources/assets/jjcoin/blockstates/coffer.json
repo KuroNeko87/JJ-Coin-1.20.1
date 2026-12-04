@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "jjcoin:block/coffer" },
+    "facing=east": { "model": "jjcoin:block/coffer", "y": 90 },
+    "facing=south": { "model": "jjcoin:block/coffer", "y": 180 },
+    "facing=west": { "model": "jjcoin:block/coffer", "y": 270 }
+  }
+}

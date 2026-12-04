@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "jjcoin:diamond_coin" }
+  ],
+  "result": {
+    "item": "jjcoin:gold_coin",
+    "count": 10
+  }
+}

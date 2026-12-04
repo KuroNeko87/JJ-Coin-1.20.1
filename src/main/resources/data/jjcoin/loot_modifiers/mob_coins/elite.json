@@ -1,0 +1,16 @@
+{
+  "type": "jjcoin:add_loot_table",
+  "conditions": [
+    {
+      "condition": "minecraft:killed_by_player"
+    },
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "type": "#jjcoin:coin_drops/elite"
+      }
+    }
+  ],
+  "table": "jjcoin:coin_drops/elite"
+}
